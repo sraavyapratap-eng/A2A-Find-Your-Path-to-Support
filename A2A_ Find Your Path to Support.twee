@@ -1,0 +1,107 @@
+:: StoryTitle
+A2A: Find Your Path to Support
+
+
+:: StoryData
+{
+  "ifid": "5830B8C6-1B26-4CF6-8F0D-4BC1CACFC7BE",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Intro",
+  "zoom": 1
+}
+
+
+:: Confidential Support {"position":"525,350","size":"100,100"}
+Confidential Support
+(link: "Confidential Case Manager")[(goto-url: 'https://titleix.utexas.edu/confidential-case-manager-students')]
+is a trained staff member who provides individual support, resources, and accommodations to UT Austin students who have experienced interpersonal violence.
+
+(link: "University Ombuds")[(goto-url: 'https://ombuds.utexas.edu/')]
+provides a neutral, informal, and independent space for information about university resources and processes for student staff, and faculty.
+
+(link: "Domestic Violence Clinic")[(goto-url: 'https://law.utexas.edu/clinics/domestic-violence/')]
+provides legal services for victims of domestic violence with a with a variety of civil legal problems including custody, divorce, visitation, housing, consumer, public assistance, and procurement of protective orders
+
+(link: "University Health Services (UHS)")[(goto-url: 'https://healthyhorns.utexas.edu/')]
+Provides confidential medical care, testing for sexually transmitted infections and pregnancy, x-rays, medical exams, and emergency contraception
+
+
+:: Counseling Services\  {"position":"825,475","size":"100,100"}
+Counseling Services
+
+Counseling and Mental Health Center (CMHC)
+Provides mental health support through assessment and referral, group and short-term individual counseling, psychiatry and well-being services to the students 
+
+(link: "DARCC")[(goto-url: 'https://www.dallasrapecrisis.org/counseling')]
+Offers Free Specialized, Trauma-Informed Counseling Services Tailored To Your Needs
+
+Asian Family Support Services of Austin
+Supports survivors of domestic violence & sexual assault with free, confidential services.
+
+
+:: Intro {"position":"675,250","size":"100,100"}
+If something happened to you and you’re not sure what to do next, this guide is here to help. There is no “right” way to respond after an experience like this. Here are some options that you have: 
+
+ Talk to a friend, roommate, family member.
+ 
+ [[Confidential Support]]
+ These resources are not mandatory reporters and will only do so if you want them too
+ 
+  [[Reporting Options]]  
+  Reporting the assault is completely up to you, you are in control.
+  
+    [[Medical Care]]  
+    You are able to receive medical attention, even if you do not want to report. This could look like treating injuries, STI/STD testing, emergency contraception, or forensic exam.
+    
+  It is okay if you’re not ready to take action. These resources will always be there for you when you want them. Support is available whether or not you report.
+
+
+
+
+
+:: Legal Services\  {"position":"600,575","size":"100,100"}
+
+Legal Services
+(link: "Texas Advocacy Project")[(goto-url: 'https://www.texasadvocacyproject.org/')]
+provides advice over the phone, support with do-it-yourself legal filing processes, and complete client representation. Services are always completely free.
+
+(link: "Legal Resources and Services")[(goto-url: 'https://deanofstudents.utexas.edu/lss/resources.php')]
+Legal Resources and Services
+For additional help with legal questions or conflict resolution, a variety of campus and community resources are available to support you
+
+(link: "Legal Aid for Survivors of Sexual Assault
+")[(goto-url: 'https://lassatexas.org/')]
+Helps survivors with legal issues stemming from sexual assault
+
+(link: "Consultations")[(goto-url: 'https://deanofstudents.utexas.edu/lss/consultations.php')]
+Legal Services for Students offers free 30-minute consultations for all currently enrolled UT Austin students
+
+
+:: Medical Care {"position":"825,350","size":"100,100"}
+Medical Care
+
+24/7 Nurse Advice Line
+512-475-6877
+
+(link: "St. David's Medical Center")[(goto-url: 'https://www.stdavids.com/locations/st-davids-medical-center')]
+Our hospital is committed to offering advanced healthcare services with a compassionate, patient-focused approach in the Austin community.
+
+(link: "University Health Services (UHS)")[(goto-url: 'https://www.healthyhorns.utexas.edu/uhs/index.html')]
+
+(link: "Dell Seton Medical Center")[(goto-url: 'https://healthcare.ascension.org/locations/texas/txaus/austin-dell-seton-medical-center-at-the-university-of-texas')]
+a full-service hospital offering 24/7 emergency care and serving as a Level I Trauma Center for adults.
+
+[[Counseling Services ]]
+
+
+
+:: Reporting Options {"position":"650,400","size":"100,100"}
+Reporting Options
+(link: "Title IX Office")[(goto-url: 'https://cm.maxient.com/reportingform.php?UTAustinURCS&layout_id=1')]
+Report an incident of sexual assault, stalking, sexual harassment, and sex discrimination. Employees are Mandatory Reporters and must report all known information related to an incident.
+(link: "Austin and UT PD")[(goto-url: 'https://police.utexas.edu/')]
+Assist victims in criminal reports. Pseudonym option is available to victims to shield the victim's identity in a police report.
+
+ [[Legal Services ]]
+
